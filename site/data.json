@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-05T21:19:06.699610+00:00",
- "generated_local": "Sat Dec 5, 1:19 PM",
+ "generated": "2026-12-06T08:52:58.148165+00:00",
+ "generated_local": "Sun Dec 6, 12:52 AM",
  "definition": {
   "wave_max_ft": 1.0,
   "wind_max_mph": 5.6,
@@ -10,125 +10,14 @@
  },
  "days": [
   {
-   "date": "2026-12-05",
-   "label": "Sat Dec 5",
-   "chance": 0.0,
-   "window": "Too late today",
-   "late": true,
-   "wave_ft": null,
-   "wind_mph": null,
-   "gust_mph": null,
-   "rain_pct": null,
-   "wave_source": null,
-   "advisory": [],
-   "within_48h": false,
-   "tides": [
-    {
-     "time": "8:25am",
-     "type": "high",
-     "ft": 6.2
-    },
-    {
-     "time": "3:20pm",
-     "type": "low",
-     "ft": -0.2
-    },
-    {
-     "time": "10:15pm",
-     "type": "high",
-     "ft": 4.4
-    }
-   ],
-   "tide_curve": [
-    [
-     7,
-     5.72
-    ],
-    [
-     8,
-     6.2
-    ],
-    [
-     9,
-     6.15
-    ],
-    [
-     10,
-     5.47
-    ],
-    [
-     11,
-     4.25
-    ],
-    [
-     12,
-     2.75
-    ],
-    [
-     13,
-     1.33
-    ],
-    [
-     14,
-     0.31
-    ],
-    [
-     15,
-     -0.17
-    ],
-    [
-     16,
-     -0.08
-    ],
-    [
-     17,
-     0.46
-    ],
-    [
-     18,
-     1.29
-    ],
-    [
-     19,
-     2.28
-    ],
-    [
-     20,
-     3.26
-    ],
-    [
-     21,
-     4.03
-    ],
-    [
-     22,
-     4.39
-    ],
-    [
-     23,
-     4.29
-    ],
-    [
-     24,
-     3.81
-    ]
-   ],
-   "sunrise": 7.25,
-   "tide_range": {
-    "ft": 6.4,
-    "high": 6.2,
-    "low": -0.2
-   }
-  },
-  {
    "date": "2026-12-06",
    "label": "Sun Dec 6",
    "chance": 0.0,
    "window": "1pm\u20134pm",
    "wave_ft": 2.1,
-   "wind_mph": 10,
-   "gust_mph": 14,
-   "rain_pct": 19,
+   "wind_mph": 12,
+   "gust_mph": 15,
+   "rain_pct": 15,
    "wave_source": "cdip",
    "advisory": [],
    "within_48h": true,
@@ -235,9 +124,9 @@
    "label": "Mon Dec 7",
    "chance": 0.0,
    "window": "8am\u201311am",
-   "wave_ft": 2.5,
+   "wave_ft": 2.4,
    "wind_mph": 7,
-   "gust_mph": 9,
+   "gust_mph": 10,
    "rain_pct": 0,
    "wave_source": "cdip",
    "advisory": [],
@@ -344,10 +233,10 @@
    "date": "2026-12-08",
    "label": "Tue Dec 8",
    "chance": 0.0,
-   "window": "1pm\u20134pm",
-   "wave_ft": 2.5,
-   "wind_mph": 5,
-   "gust_mph": 8,
+   "window": "8am\u201311am",
+   "wave_ft": 2.6,
+   "wind_mph": 8,
+   "gust_mph": 12,
    "rain_pct": 0,
    "wave_source": "cdip",
    "advisory": [],
@@ -449,12 +338,12 @@
    "date": "2026-12-09",
    "label": "Wed Dec 9",
    "chance": 0.0,
-   "window": "1pm\u20134pm",
+   "window": "12pm\u20133pm",
    "wave_ft": 2.9,
-   "wind_mph": 7,
-   "gust_mph": 9,
+   "wind_mph": 9,
+   "gust_mph": 13,
    "rain_pct": 0,
-   "wave_source": "offshore",
+   "wave_source": "cdip",
    "advisory": [],
    "within_48h": false,
    "tides": [
@@ -554,11 +443,11 @@
    "date": "2026-12-10",
    "label": "Thu Dec 10",
    "chance": 0.0,
-   "window": "1pm\u20134pm",
-   "wave_ft": 2.6,
-   "wind_mph": 8,
-   "gust_mph": 12,
-   "rain_pct": 7,
+   "window": "11am\u20132pm",
+   "wave_ft": 2.7,
+   "wind_mph": 9,
+   "gust_mph": 13,
+   "rain_pct": 5,
    "wave_source": "offshore",
    "advisory": [],
    "within_48h": false,
@@ -660,10 +549,10 @@
    "label": "Fri Dec 11",
    "chance": 0.0,
    "window": "8am\u201311am",
-   "wave_ft": 2.5,
+   "wave_ft": 2.7,
    "wind_mph": 12,
-   "gust_mph": 15,
-   "rain_pct": 5,
+   "gust_mph": 16,
+   "rain_pct": 1,
    "wave_source": "offshore",
    "advisory": [],
    "within_48h": false,
@@ -759,11 +648,116 @@
     "high": 5.8,
     "low": -0.5
    }
+  },
+  {
+   "date": "2026-12-12",
+   "label": "Sat Dec 12",
+   "chance": 0.002,
+   "window": "1pm\u20134pm",
+   "wave_ft": 2.4,
+   "wind_mph": 5,
+   "gust_mph": 7,
+   "rain_pct": 2,
+   "wave_source": "offshore",
+   "advisory": [],
+   "within_48h": false,
+   "tides": [
+    {
+     "time": "12:28pm",
+     "type": "high",
+     "ft": 5.6
+    },
+    {
+     "time": "7:31pm",
+     "type": "low",
+     "ft": -0.4
+    }
+   ],
+   "tide_curve": [
+    [
+     7,
+     3.44
+    ],
+    [
+     8,
+     3.64
+    ],
+    [
+     9,
+     4.07
+    ],
+    [
+     10,
+     4.65
+    ],
+    [
+     11,
+     5.2
+    ],
+    [
+     12,
+     5.55
+    ],
+    [
+     13,
+     5.53
+    ],
+    [
+     14,
+     5.03
+    ],
+    [
+     15,
+     4.02
+    ],
+    [
+     16,
+     2.69
+    ],
+    [
+     17,
+     1.33
+    ],
+    [
+     18,
+     0.26
+    ],
+    [
+     19,
+     -0.3
+    ],
+    [
+     20,
+     -0.31
+    ],
+    [
+     21,
+     0.14
+    ],
+    [
+     22,
+     0.93
+    ],
+    [
+     23,
+     1.9
+    ],
+    [
+     24,
+     2.88
+    ]
+   ],
+   "sunrise": 7.33,
+   "tide_range": {
+    "ft": 6.0,
+    "high": 5.6,
+    "low": -0.4
+   }
   }
  ],
  "alerts": [],
  "sources": {
   "cdip_hours": 16,
-  "nws_updated": "2026-12-05T20:31:46+00:00"
+  "nws_updated": "2026-12-06T06:26:54+00:00"
  }
 }

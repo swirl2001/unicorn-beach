@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25T19:20:38.119213+00:00",
- "generated_local": "Fri Dec 25, 11:20 AM",
+ "generated": "2026-12-26T18:08:43.159249+00:00",
+ "generated_local": "Sat Dec 26, 10:08 AM",
  "definition": {
   "wave_max_ft": 1.0,
   "wind_max_mph": 5.6,
@@ -10,121 +10,18 @@
  },
  "days": [
   {
-   "date": "2026-12-25",
-   "label": "Fri Dec 25",
-   "chance": 0.0,
-   "window": "2pm\u20135pm",
-   "wave_ft": 2.9,
-   "wind_mph": 9,
-   "gust_mph": 14,
-   "rain_pct": 0,
-   "wave_source": "cdip",
-   "advisory": [],
-   "within_48h": true,
-   "tides": [
-    {
-     "time": "11:30am",
-     "type": "high",
-     "ft": 7.1
-    },
-    {
-     "time": "6:29pm",
-     "type": "low",
-     "ft": -1.7
-    }
-   ],
-   "tide_curve": [
-    [
-     7,
-     3.62
-    ],
-    [
-     8,
-     4.5
-    ],
-    [
-     9,
-     5.52
-    ],
-    [
-     10,
-     6.43
-    ],
-    [
-     11,
-     7.0
-    ],
-    [
-     12,
-     6.99
-    ],
-    [
-     13,
-     6.22
-    ],
-    [
-     14,
-     4.69
-    ],
-    [
-     15,
-     2.7
-    ],
-    [
-     16,
-     0.7
-    ],
-    [
-     17,
-     -0.83
-    ],
-    [
-     18,
-     -1.61
-    ],
-    [
-     19,
-     -1.61
-    ],
-    [
-     20,
-     -0.96
-    ],
-    [
-     21,
-     0.14
-    ],
-    [
-     22,
-     1.49
-    ],
-    [
-     23,
-     2.87
-    ],
-    [
-     24,
-     4.1
-    ]
-   ],
-   "sunrise": 7.42,
-   "tide_range": {
-    "ft": 8.8,
-    "high": 7.1,
-    "low": -1.7
-   }
-  },
-  {
    "date": "2026-12-26",
    "label": "Sat Dec 26",
    "chance": 0.0,
-   "window": "1pm\u20134pm",
-   "wave_ft": 3.8,
-   "wind_mph": 21,
-   "gust_mph": 28,
-   "rain_pct": 25,
+   "window": "12pm\u20133pm",
+   "wave_ft": 3.6,
+   "wind_mph": 20,
+   "gust_mph": 26,
+   "rain_pct": 83,
    "wave_source": "cdip",
-   "advisory": [],
+   "advisory": [
+    "Small Craft Advisory"
+   ],
    "within_48h": true,
    "tides": [
     {
@@ -225,12 +122,12 @@
    "chance": 0.0,
    "window": "2pm\u20135pm",
    "wave_ft": 2.9,
-   "wind_mph": 10,
-   "gust_mph": 15,
-   "rain_pct": 0,
+   "wind_mph": 9,
+   "gust_mph": 14,
+   "rain_pct": 7,
    "wave_source": "cdip",
    "advisory": [],
-   "within_48h": false,
+   "within_48h": true,
    "tides": [
     {
      "time": "1:20pm",
@@ -328,14 +225,14 @@
    "date": "2026-12-28",
    "label": "Mon Dec 28",
    "chance": 0.0,
-   "window": "10am\u20131pm",
-   "wave_ft": 3.4,
-   "wind_mph": 18,
-   "gust_mph": 26,
-   "rain_pct": 100,
+   "window": "8am\u201311am",
+   "wave_ft": 3.3,
+   "wind_mph": 20,
+   "gust_mph": 30,
+   "rain_pct": 99,
    "wave_source": "cdip",
    "advisory": [],
-   "within_48h": false,
+   "within_48h": true,
    "tides": [
     {
      "time": "8:34am",
@@ -438,12 +335,12 @@
    "date": "2026-12-29",
    "label": "Tue Dec 29",
    "chance": 0.0,
-   "window": "8am\u201311am",
-   "wave_ft": 4.0,
-   "wind_mph": 21,
-   "gust_mph": 26,
+   "window": "10am\u20131pm",
+   "wave_ft": 3.7,
+   "wind_mph": 18,
+   "gust_mph": 25,
    "rain_pct": 95,
-   "wave_source": "offshore",
+   "wave_source": "cdip",
    "advisory": [],
    "within_48h": false,
    "tides": [
@@ -548,11 +445,11 @@
    "date": "2026-12-30",
    "label": "Wed Dec 30",
    "chance": 0.0,
-   "window": "8am\u201311am",
-   "wave_ft": 5.3,
-   "wind_mph": 30,
-   "gust_mph": 40,
-   "rain_pct": 97,
+   "window": "2pm\u20135pm",
+   "wave_ft": 4.9,
+   "wind_mph": 32,
+   "gust_mph": 39,
+   "rain_pct": 99,
    "wave_source": "offshore",
    "advisory": [],
    "within_48h": false,
@@ -658,11 +555,11 @@
    "date": "2026-12-31",
    "label": "Thu Dec 31",
    "chance": 0.0,
-   "window": "10am\u20131pm",
-   "wave_ft": 4.8,
+   "window": "8am\u201311am",
+   "wave_ft": 4.4,
    "wind_mph": 23,
-   "gust_mph": 29,
-   "rain_pct": 96,
+   "gust_mph": 30,
+   "rain_pct": 98,
    "wave_source": "offshore",
    "advisory": [],
    "within_48h": false,
@@ -763,22 +660,122 @@
     "high": 3.7,
     "low": 1.1
    }
+  },
+  {
+   "date": "2027-01-01",
+   "label": "Fri Jan 1",
+   "chance": 0.0,
+   "window": "12pm\u20133pm",
+   "wave_ft": 3.9,
+   "wind_mph": 15,
+   "gust_mph": 17,
+   "rain_pct": 84,
+   "wave_source": "offshore",
+   "advisory": [],
+   "within_48h": false,
+   "tides": [
+    {
+     "time": "1:22pm",
+     "type": "low",
+     "ft": 0.5
+    },
+    {
+     "time": "8:08pm",
+     "type": "high",
+     "ft": 3.8
+    }
+   ],
+   "tide_curve": [
+    [
+     7,
+     5.91
+    ],
+    [
+     8,
+     5.26
+    ],
+    [
+     9,
+     4.2
+    ],
+    [
+     10,
+     2.95
+    ],
+    [
+     11,
+     1.8
+    ],
+    [
+     12,
+     0.97
+    ],
+    [
+     13,
+     0.57
+    ],
+    [
+     14,
+     0.62
+    ],
+    [
+     15,
+     1.03
+    ],
+    [
+     16,
+     1.65
+    ],
+    [
+     17,
+     2.38
+    ],
+    [
+     18,
+     3.09
+    ],
+    [
+     19,
+     3.62
+    ],
+    [
+     20,
+     3.84
+    ],
+    [
+     21,
+     3.72
+    ],
+    [
+     22,
+     3.35
+    ],
+    [
+     23,
+     2.93
+    ],
+    [
+     24,
+     2.67
+    ]
+   ],
+   "sunrise": 7.5,
+   "tide_range": {
+    "ft": 3.3,
+    "high": 3.8,
+    "low": 0.5
+   }
   }
  ],
  "alerts": [
   {
-   "event": "Gale Warning",
-   "start": "2026-12-26T03:00:00-08:00",
-   "end": "2026-12-26T09:00:00-08:00"
-  },
-  {
    "event": "Small Craft Advisory",
-   "start": "2026-12-25T21:00:00-08:00",
-   "end": "2026-12-26T03:00:00-08:00"
+   "start": "2026-12-26T09:00:00-08:00",
+   "end": "2026-12-26T15:00:00-08:00"
   }
  ],
  "sources": {
   "cdip_hours": 16,
-  "nws_updated": "2026-12-25T18:26:38+00:00"
+  "nws_updated": "2026-12-26T16:47:08+00:00"
  }
 }

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T08:21:21.209707+00:00",
- "generated_local": "Tue Dec 29, 12:21 AM",
+ "generated": "2026-12-29T20:49:01.591456+00:00",
+ "generated_local": "Tue Dec 29, 12:49 PM",
  "definition": {
   "wave_max_ft": 1.0,
   "wind_max_mph": 5.6,
@@ -13,15 +13,14 @@
    "date": "2026-12-29",
    "label": "Tue Dec 29",
    "chance": 0.0,
-   "window": "8am\u201311am",
-   "wave_ft": 3.9,
-   "wind_mph": 21,
-   "gust_mph": 30,
-   "rain_pct": 78,
+   "window": "1pm\u20134pm",
+   "wave_ft": 4.0,
+   "wind_mph": 32,
+   "gust_mph": 44,
+   "rain_pct": 99,
    "wave_source": "cdip",
    "advisory": [
-    "Gale Warning",
-    "Small Craft Advisory"
+    "Gale Warning"
    ],
    "within_48h": true,
    "tides": [
@@ -127,12 +126,14 @@
    "label": "Wed Dec 30",
    "chance": 0.0,
    "window": "8am\u201311am",
-   "wave_ft": 5.0,
+   "wave_ft": 5.1,
    "wind_mph": 28,
-   "gust_mph": 41,
-   "rain_pct": 98,
+   "gust_mph": 43,
+   "rain_pct": 99,
    "wave_source": "cdip",
-   "advisory": [],
+   "advisory": [
+    "Gale Warning"
+   ],
    "within_48h": true,
    "tides": [
     {
@@ -237,10 +238,10 @@
    "label": "Thu Dec 31",
    "chance": 0.0,
    "window": "2pm\u20135pm",
-   "wave_ft": 4.4,
-   "wind_mph": 14,
-   "gust_mph": 20,
-   "rain_pct": 84,
+   "wave_ft": 4.3,
+   "wind_mph": 12,
+   "gust_mph": 16,
+   "rain_pct": 78,
    "wave_source": "cdip",
    "advisory": [],
    "within_48h": false,
@@ -347,10 +348,10 @@
    "label": "Fri Jan 1",
    "chance": 0.0,
    "window": "10am\u20131pm",
-   "wave_ft": 3.5,
-   "wind_mph": 15,
-   "gust_mph": 22,
-   "rain_pct": 86,
+   "wave_ft": 3.2,
+   "wind_mph": 20,
+   "gust_mph": 30,
+   "rain_pct": 88,
    "wave_source": "cdip",
    "advisory": [],
    "within_48h": false,
@@ -452,10 +453,10 @@
    "label": "Sat Jan 2",
    "chance": 0.0,
    "window": "2pm\u20135pm",
-   "wave_ft": 3.7,
-   "wind_mph": 15,
-   "gust_mph": 18,
-   "rain_pct": 10,
+   "wave_ft": 4.3,
+   "wind_mph": 18,
+   "gust_mph": 23,
+   "rain_pct": 7,
    "wave_source": "offshore",
    "advisory": [],
    "within_48h": false,
@@ -557,10 +558,10 @@
    "label": "Sun Jan 3",
    "chance": 0.0,
    "window": "8am\u201311am",
-   "wave_ft": 4.0,
-   "wind_mph": 25,
+   "wave_ft": 2.9,
+   "wind_mph": 23,
    "gust_mph": 35,
-   "rain_pct": 92,
+   "rain_pct": 97,
    "wave_source": "offshore",
    "advisory": [],
    "within_48h": false,
@@ -667,10 +668,10 @@
    "label": "Mon Jan 4",
    "chance": 0.0,
    "window": "2pm\u20135pm",
-   "wave_ft": 3.9,
-   "wind_mph": 12,
-   "gust_mph": 13,
-   "rain_pct": 52,
+   "wave_ft": 3.3,
+   "wind_mph": 7,
+   "gust_mph": 10,
+   "rain_pct": 33,
    "wave_source": "offshore",
    "advisory": [],
    "within_48h": false,
@@ -775,23 +776,13 @@
  ],
  "alerts": [
   {
-   "event": "Storm Warning",
-   "start": "2026-12-29T15:00:00-08:00",
-   "end": "2026-12-30T03:00:00-08:00"
-  },
-  {
-   "event": "Small Craft Advisory",
-   "start": "2026-12-29T03:00:00-08:00",
-   "end": "2026-12-29T09:00:00-08:00"
-  },
-  {
    "event": "Gale Warning",
    "start": "2026-12-29T09:00:00-08:00",
-   "end": "2026-12-29T15:00:00-08:00"
+   "end": "2026-12-30T09:00:00-08:00"
   }
  ],
  "sources": {
   "cdip_hours": 16,
-  "nws_updated": "2026-12-29T06:26:35+00:00"
+  "nws_updated": "2026-12-29T18:26:03+00:00"
  }
 }

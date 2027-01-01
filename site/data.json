@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T20:33:56.972305+00:00",
- "generated_local": "Thu Dec 31, 12:33 PM",
+ "generated": "2027-01-01T08:22:19.982689+00:00",
+ "generated_local": "Fri Jan 1, 12:22 AM",
  "definition": {
   "wave_max_ft": 1.0,
   "wind_max_mph": 5.6,
@@ -10,112 +10,29 @@
  },
  "days": [
   {
-   "date": "2026-12-31",
-   "label": "Thu Dec 31",
-   "chance": 0.0,
-   "window": "2pm\u20135pm",
-   "wave_ft": 4.3,
-   "wind_mph": 13,
-   "gust_mph": 17,
-   "rain_pct": 9,
-   "wave_source": "cdip",
-   "advisory": [],
-   "within_48h": true,
-   "tides": [],
-   "tide_curve": [
-    [
-     7,
-     5.33
-    ],
-    [
-     8,
-     4.42
-    ],
-    [
-     9,
-     3.3
-    ],
-    [
-     10,
-     2.25
-    ],
-    [
-     11,
-     1.49
-    ],
-    [
-     12,
-     1.12
-    ],
-    [
-     13,
-     1.18
-    ],
-    [
-     14,
-     1.57
-    ],
-    [
-     15,
-     2.15
-    ],
-    [
-     16,
-     2.77
-    ],
-    [
-     17,
-     3.34
-    ],
-    [
-     18,
-     3.68
-    ],
-    [
-     19,
-     3.7
-    ],
-    [
-     20,
-     3.39
-    ],
-    [
-     21,
-     2.89
-    ],
-    [
-     22,
-     2.4
-    ],
-    [
-     23,
-     2.11
-    ],
-    [
-     24,
-     2.15
-    ]
-   ],
-   "sunrise": 7.5,
-   "tide_range": {
-    "ft": 4.2,
-    "high": 5.3,
-    "low": 1.1
-   }
-  },
-  {
    "date": "2027-01-01",
    "label": "Fri Jan 1",
    "chance": 0.0,
    "window": "2pm\u20135pm",
    "wave_ft": 3.1,
    "wind_mph": 9,
-   "gust_mph": 14,
-   "rain_pct": 31,
+   "gust_mph": 13,
+   "rain_pct": 17,
    "wave_source": "cdip",
    "advisory": [],
    "within_48h": true,
-   "tides": [],
+   "tides": [
+    {
+     "time": "1:22pm",
+     "type": "low",
+     "ft": 0.5
+    },
+    {
+     "time": "8:08pm",
+     "type": "high",
+     "ft": 3.8
+    }
+   ],
    "tide_curve": [
     [
      7,
@@ -192,9 +109,9 @@
    ],
    "sunrise": 7.5,
    "tide_range": {
-    "ft": 5.3,
-    "high": 5.9,
-    "low": 0.6
+    "ft": 3.3,
+    "high": 3.8,
+    "low": 0.5
    }
   },
   {
@@ -202,14 +119,25 @@
    "label": "Sat Jan 2",
    "chance": 0.0,
    "window": "2pm\u20135pm",
-   "wave_ft": 3.6,
-   "wind_mph": 14,
-   "gust_mph": 20,
-   "rain_pct": 22,
+   "wave_ft": 3.3,
+   "wind_mph": 15,
+   "gust_mph": 21,
+   "rain_pct": 23,
    "wave_source": "cdip",
    "advisory": [],
-   "within_48h": false,
-   "tides": [],
+   "within_48h": true,
+   "tides": [
+    {
+     "time": "2:16pm",
+     "type": "low",
+     "ft": 0.1
+    },
+    {
+     "time": "9:22pm",
+     "type": "high",
+     "ft": 4.1
+    }
+   ],
    "tide_curve": [
     [
      7,
@@ -286,8 +214,8 @@
    ],
    "sunrise": 7.5,
    "tide_range": {
-    "ft": 6.0,
-    "high": 6.1,
+    "ft": 4.0,
+    "high": 4.1,
     "low": 0.1
    }
   },
@@ -297,13 +225,29 @@
    "chance": 0.0,
    "window": "2pm\u20135pm",
    "wave_ft": 3.7,
-   "wind_mph": 14,
-   "gust_mph": 18,
-   "rain_pct": 67,
+   "wind_mph": 12,
+   "gust_mph": 16,
+   "rain_pct": 44,
    "wave_source": "cdip",
    "advisory": [],
    "within_48h": false,
-   "tides": [],
+   "tides": [
+    {
+     "time": "7:46am",
+     "type": "high",
+     "ft": 6.2
+    },
+    {
+     "time": "3:03pm",
+     "type": "low",
+     "ft": -0.2
+    },
+    {
+     "time": "10:19pm",
+     "type": "high",
+     "ft": 4.4
+    }
+   ],
    "tide_curve": [
     [
      7,
@@ -380,8 +324,8 @@
    ],
    "sunrise": 7.5,
    "tide_range": {
-    "ft": 6.3,
-    "high": 6.1,
+    "ft": 6.4,
+    "high": 6.2,
     "low": -0.2
    }
   },
@@ -389,15 +333,31 @@
    "date": "2027-01-04",
    "label": "Mon Jan 4",
    "chance": 0.0,
-   "window": "8am\u201311am",
-   "wave_ft": 2.8,
+   "window": "10am\u20131pm",
+   "wave_ft": 2.4,
    "wind_mph": 12,
-   "gust_mph": 16,
-   "rain_pct": 66,
-   "wave_source": "offshore",
+   "gust_mph": 17,
+   "rain_pct": 54,
+   "wave_source": "cdip",
    "advisory": [],
    "within_48h": false,
-   "tides": [],
+   "tides": [
+    {
+     "time": "8:28am",
+     "type": "high",
+     "ft": 6.2
+    },
+    {
+     "time": "3:43pm",
+     "type": "low",
+     "ft": -0.4
+    },
+    {
+     "time": "11:04pm",
+     "type": "high",
+     "ft": 4.6
+    }
+   ],
    "tide_curve": [
     [
      7,
@@ -474,8 +434,8 @@
    ],
    "sunrise": 7.5,
    "tide_range": {
-    "ft": 6.5,
-    "high": 6.1,
+    "ft": 6.6,
+    "high": 6.2,
     "low": -0.4
    }
   },
@@ -483,15 +443,31 @@
    "date": "2027-01-05",
    "label": "Tue Jan 5",
    "chance": 0.0,
-   "window": "2pm\u20135pm",
-   "wave_ft": 3.6,
+   "window": "10am\u20131pm",
+   "wave_ft": 3.7,
    "wind_mph": 21,
-   "gust_mph": 24,
-   "rain_pct": 88,
+   "gust_mph": 30,
+   "rain_pct": 90,
    "wave_source": "offshore",
    "advisory": [],
    "within_48h": false,
-   "tides": [],
+   "tides": [
+    {
+     "time": "9:08am",
+     "type": "high",
+     "ft": 6.2
+    },
+    {
+     "time": "4:20pm",
+     "type": "low",
+     "ft": -0.5
+    },
+    {
+     "time": "11:43pm",
+     "type": "high",
+     "ft": 4.7
+    }
+   ],
    "tide_curve": [
     [
      7,
@@ -578,14 +554,25 @@
    "label": "Wed Jan 6",
    "chance": 0.0,
    "window": "8am\u201311am",
-   "wave_ft": 3.8,
-   "wind_mph": 22,
-   "gust_mph": 30,
-   "rain_pct": 79,
+   "wave_ft": 3.9,
+   "wind_mph": 23,
+   "gust_mph": 32,
+   "rain_pct": 87,
    "wave_source": "offshore",
    "advisory": [],
    "within_48h": false,
-   "tides": [],
+   "tides": [
+    {
+     "time": "9:47am",
+     "type": "high",
+     "ft": 6.2
+    },
+    {
+     "time": "4:54pm",
+     "type": "low",
+     "ft": -0.6
+    }
+   ],
    "tide_curve": [
     [
      7,
@@ -662,8 +649,113 @@
    ],
    "sunrise": 7.5,
    "tide_range": {
-    "ft": 6.7,
+    "ft": 6.8,
     "high": 6.2,
+    "low": -0.6
+   }
+  },
+  {
+   "date": "2027-01-07",
+   "label": "Thu Jan 7",
+   "chance": 0.0,
+   "window": "10am\u20131pm",
+   "wave_ft": 3.4,
+   "wind_mph": 21,
+   "gust_mph": 28,
+   "rain_pct": 54,
+   "wave_source": "offshore",
+   "advisory": [],
+   "within_48h": false,
+   "tides": [
+    {
+     "time": "10:24am",
+     "type": "high",
+     "ft": 6.1
+    },
+    {
+     "time": "5:26pm",
+     "type": "low",
+     "ft": -0.6
+    }
+   ],
+   "tide_curve": [
+    [
+     7,
+     4.25
+    ],
+    [
+     8,
+     5.0
+    ],
+    [
+     9,
+     5.67
+    ],
+    [
+     10,
+     6.08
+    ],
+    [
+     11,
+     6.02
+    ],
+    [
+     12,
+     5.36
+    ],
+    [
+     13,
+     4.14
+    ],
+    [
+     14,
+     2.61
+    ],
+    [
+     15,
+     1.12
+    ],
+    [
+     16,
+     0.01
+    ],
+    [
+     17,
+     -0.54
+    ],
+    [
+     18,
+     -0.51
+    ],
+    [
+     19,
+     0.02
+    ],
+    [
+     20,
+     0.89
+    ],
+    [
+     21,
+     1.94
+    ],
+    [
+     22,
+     3.01
+    ],
+    [
+     23,
+     3.96
+    ],
+    [
+     24,
+     4.57
+    ]
+   ],
+   "sunrise": 7.5,
+   "tide_range": {
+    "ft": 6.7,
+    "high": 6.1,
     "low": -0.6
    }
   }
@@ -671,6 +763,6 @@
  "alerts": [],
  "sources": {
   "cdip_hours": 16,
-  "nws_updated": "2026-12-31T20:26:07+00:00"
+  "nws_updated": "2027-01-01T07:52:03+00:00"
  }
 }
